@@ -1,0 +1,7 @@
+acc/br/GenAi/model/ChatLog.class
+acc/br/GenAi/ChatClientConfig.class
+acc/br/GenAi/model/ChatLog$ChatLogBuilder.class
+acc/br/GenAi/repository/ChatLogRepository.class
+acc/br/GenAi/controller/ChatController.class
+acc/br/GenAi/service/ChatService.class
+acc/br/GenAi/GenAiApplication.class
